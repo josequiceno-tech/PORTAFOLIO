@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alejandro - Code Artisan | Ingeniería Web Senior</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="80">
+    
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-light bg-white shadow-sm" id="navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#hero">
+                <i class="fas fa-code me-2 text-primary"></i>Alejandro
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#hero">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#perfil">Perfil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experiencia">Experiencia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="hero" class="hero-section min-vh-100 d-flex align-items-center">
+        <div class="container text-center">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h1 class="display-3 fw-bold mb-4 animate-hero">Alejandro</h1>
+                    <h2 class="display-6 fw-normal text-muted mb-4">Code Artisan | Ingeniería Web Senior</h2>
+                    <p class="lead fs-4 mb-5">Transformo ideas complejas en soluciones digitales elegantes con <strong>10+ años</strong> de experiencia</p>
+                    <a href="#contacto" class="btn btn-primary btn-lg px-5 py-3 fs-5 rounded-pill shadow-lg">
+                        <i class="fas fa-arrow-down me-2"></i>Trabajemos Juntos
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Perfil -->
+    <section id="perfil" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="img/YO.jpeg" 
+class="img-fluid rounded-circle shadow-lg" 
+alt="Alejandro"
+style="width: 300px; height: 300px; object-fit: cover;">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold mb-4">Ingeniero Senior</h2>
+                    <p class="lead mb-4">Con más de <strong>10 años</strong> liderando equipos de desarrollo en empresas tecnológicas de Colombia y Silicon Valley.</p>
+                    <p class="fs-5 text-muted">Especialista en arquitecturas escalables, sistemas distribuidos y experiencia de usuario excepcional. He construido plataformas que han impactado a <strong>millones de usuarios</strong>.</p>
+                    <div class="mt-5">
+                        <h5 class="fw-bold text-primary mb-3">Desde Jamundí al Mundo</h5>
+                        <p>Colombiano apasionado que combina la calidez vallecaucana con estándares internacionales de ingeniería.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="py-5">
+        <div class="container">
+            <h2 class="text-center display-5 fw-bold mb-5">Habilidades Técnicas</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="skill-card h-100 text-center p-4 border rounded-4 shadow-sm hover-lift">
+                        <i class="fas fa-cogs fa-3x text-primary mb-4"></i>
+                        <h4 class="fw-bold mb-3">Frontend</h4>
+                        <div class="progress mb-3">
+                            <div class="progress-bar bg-primary" style="width: 98%"></div>
+                        </div>
+                        <small class="text-muted">React, Vue, Angular, Next.js</small>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="skill-card h-100 text-center p-4 border rounded-4 shadow-sm hover-lift">
+                        <i class="fas fa-server fa-3x text-primary mb-4"></i>
+                        <h4 class="fw-bold mb-3">Backend</h4>
+                        <div class="progress mb-3">
+                            <div class="progress-bar bg-primary" style="width: 97%"></div>
+                        </div>
+                        <small class="text-muted">Node.js, Python, Go, Java</small>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="skill-card h-100 text-center p-4 border rounded-4 shadow-sm hover-lift">
+                        <i class="fas fa-database fa-3x text-primary mb-4"></i>
+                        <h4 class="fw-bold mb-3">Databases</h4>
+                        <div class="progress mb-3">
+                            <div class="progress-bar bg-primary" style="width: 96%"></div>
+                        </div>
+                        <small class="text-muted">PostgreSQL, MongoDB, Redis, DynamoDB</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiencia -->
+    <section id="experiencia" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center display-5 fw-bold mb-5">Experiencia Profesional</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div class="timeline-content">
+                                <h4 class="fw-bold">Ingeniero Líder - Rappi <span class="badge bg-primary ms-2">2022 - Presente</span></h4>
+                                <p>Lideré el equipo de 15 ingenieros que desarrolló la nueva arquitectura de microservicios, mejorando la escalabilidad en un 400%.</p>
+                                <ul class="mt-3">
+                                    <li>Rediseño completo del sistema de pagos (Node.js + Kafka)</li>
+                                    <li>Implementación de GraphQL Federation</li>
+                                    <li>Migración a AWS EKS (Kubernetes)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div class="timeline-content">
+                                <h4 class="fw-bold">Arquitecto Senior - Nubank <span class="badge bg-primary ms-2">2019 - 2022</span></h4>
+                                <p>Arquitecté el sistema antifraude que procesa 10M+ transacciones diarias con 99.99% de precisión.</p>
+                                <ul class="mt-3">
+                                    <li>Machine Learning con Python + TensorFlow</li>
+                                    <li>Arquitectura Serverless (Lambda + DynamoDB)</li>
+                                    <li>Reducción de latencia del 60%</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div class="timeline-content">
+                                <h4 class="fw-bold">Full Stack Developer - Platzi <span class="badge bg-primary ms-2">2016 - 2019</span></h4>
+                                <p>Desarrollé la plataforma educativa que ahora tiene 3M+ estudiantes activos.</p>
+                                <ul class="mt-3">
+                                    <li>React + Redux + Node.js + PostgreSQL</li>
+                                    <li>Implementación de WebSockets para clases en vivo</li>
+                                    <li>Optimización SEO que aumentó conversiones 35%</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="py-5">
+        <div class="container">
+            <h2 class="text-center display-5 fw-bold mb-5">Proyectos Destacados</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card h-100 shadow-lg border-0 hover-scale">
+                        <div class="card-body p-5">
+                            <h5 class="card-title fw-bold fs-4 mb-3">Rappi Pay 2.0</h5>
+                            <p class="card-text">Sistema de pagos en tiempo real que procesa $500M mensuales con 99.99% uptime.</p>
+                            <div class="tech-stack mb-4">
+                                <span class="badge bg-primary me-1 mb-1">Node.js</span>
+                                <span class="badge bg-primary me-1 mb-1">Kafka</span>
+                                <span class="badge bg-primary me-1 mb-1">Kubernetes</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-primary">Ver Proyecto</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Repetir para otros proyectos -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card h-100 shadow-lg border-0 hover-scale">
+                        <div class="card-body p-5">
+                            <h5 class="card-title fw-bold fs-4 mb-3">Nubank Antifraude</h5>
+                            <p class="card-text">Sistema ML que detecta fraudes en tiempo real con 99.9% precisión.</p>
+                            <div class="tech-stack mb-4">
+                                <span class="badge bg-primary me-1 mb-1">Python</span>
+                                <span class="badge bg-primary me-1 mb-1">TensorFlow</span>
+                                <span class="badge bg-primary me-1 mb-1">AWS Lambda</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-primary">Ver Proyecto</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card h-100 shadow-lg border-0 hover-scale">
+                        <div class="card-body p-5">
+                            <h5 class="card-title fw-bold fs-4 mb-3">Platzi Live</h5>
+                            <p class="card-text">Plataforma de clases en vivo para 3M+ estudiantes con WebRTC.</p>
+                            <div class="tech-stack mb-4">
+                                <span class="badge bg-primary me-1 mb-1">React</span>
+                                <span class="badge bg-primary me-1 mb-1">WebRTC</span>
+                                <span class="badge bg-primary me-1 mb-1">Socket.io</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-primary">Ver Proyecto</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="display-5 fw-bold mb-4">Hablemos de tu Proyecto</h2>
+                    <p class="lead fs-4 mb-5">¿Listo para llevar tu idea al siguiente nivel? Escríbeme y empecemos.</p>
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-md-3">
+                            <a href="mailto:alejandro@codeartisan.co" class="contact-link d-flex flex-column align-items-center text-decoration-none text-white">
+                                <i class="fas fa-envelope fa-2x mb-3"></i>
+                                <span>Email</span>
+                            </a>
+                        </div>
+                        <div class="col-md-3">
+                            <a href="#" class="contact-link d-flex flex-column align-items-center text-decoration-none text-white">
+                                <i class="fab fa-linkedin fa-2x mb-3"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                        </div>
+                        <div class="col-md-3">
+                            <a href="#" class="contact-link d-flex flex-column align-items-center text-decoration-none text-white">
+                                <i class="fab fa-github fa-2x mb-3"></i>
+                                <span>GitHub</span>
+                            </a>
+                        </div>
+                        <div class="col-md-3">
+                            <a href="#" class="contact-link d-flex flex-column align-items-center text-decoration-none text-white">
+                                <i class="fab fa-whatsapp fa-2x mb-3"></i>
+                                <span>WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
